@@ -1,0 +1,1517 @@
+[2025-10-05 20:14:21] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:14:21] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:14:21] [INFO] Date: 2025-10-05 20:14:21
+[2025-10-05 20:14:21] [INFO] Utilisateur: mohamed-amine-haouat
+[2025-10-05 20:14:21] [INFO] Validation des prérequis système...
+[2025-10-05 20:14:21] [WARNING] Script non exécuté en root - certaines fonctionnalités limitées
+[2025-10-05 20:14:21] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:14:21] [INFO] Répertoire temporaire: /tmp/tmp.hGK9ouTUMj
+[2025-10-05 20:14:21] [INFO] === Début du monitoring système ===
+[2025-10-05 20:14:21] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:14:21] [INFO] Utilisation CPU: 10%
+[2025-10-05 20:14:21] [SUCCESS] CPU: 10% - Normal
+[2025-10-05 20:14:21] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:14:21] [INFO] Mémoire: 9567MB / 15719MB (60%)
+[2025-10-05 20:14:21] [SUCCESS] Mémoire: 60% - Normal
+[2025-10-05 20:14:21] [INFO] SWAP: 1805MB / 12287MB (14%)
+[2025-10-05 20:14:21] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:14:21] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:14:21] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:14:21] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:14:21] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:14:21] [INFO] Surveillance de la charge système...
+[2025-10-05 20:14:21] [INFO] Load Average: 0.32 (CPU: 12)
+[2025-10-05 20:14:21] [SUCCESS] Charge système: 0.32 - Normal
+[2025-10-05 20:14:21] [INFO] Nombre de processus: 434
+[2025-10-05 20:14:21] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:14:21] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:14:21] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:14:21] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:14:21] [INFO] Nettoyage en cours...
+[2025-10-05 20:14:21] [INFO] Répertoire temporaire supprimé: /tmp/tmp.hGK9ouTUMj
+[2025-10-05 20:14:21] [INFO] Nettoyage terminé
+[2025-10-05 20:19:18] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:19:18] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:19:18] [INFO] Date: 2025-10-05 20:19:18
+[2025-10-05 20:19:18] [INFO] Utilisateur: root
+[2025-10-05 20:19:18] [INFO] Validation des prérequis système...
+[2025-10-05 20:19:18] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:19:18] [INFO] Répertoire temporaire: /tmp/tmp.RxALOBk47j
+[2025-10-05 20:19:18] [INFO] === Début du monitoring système ===
+[2025-10-05 20:19:18] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:19:19] [INFO] Utilisation CPU: 10%
+[2025-10-05 20:19:19] [SUCCESS] CPU: 10% - Normal
+[2025-10-05 20:19:19] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:19:19] [INFO] Mémoire: 9707MB / 15719MB (61%)
+[2025-10-05 20:19:19] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 20:19:19] [INFO] SWAP: 1805MB / 12287MB (14%)
+[2025-10-05 20:19:19] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:19:19] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:19:19] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:19:19] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:19:19] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:19:19] [INFO] Surveillance de la charge système...
+[2025-10-05 20:19:19] [INFO] Load Average: 0.78 (CPU: 12)
+[2025-10-05 20:19:19] [SUCCESS] Charge système: 0.78 - Normal
+[2025-10-05 20:19:19] [INFO] Nombre de processus: 434
+[2025-10-05 20:19:19] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:19:19] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:19:19] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:19:19] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:19:19] [INFO] Nettoyage en cours...
+[2025-10-05 20:19:19] [INFO] Répertoire temporaire supprimé: /tmp/tmp.RxALOBk47j
+[2025-10-05 20:19:19] [INFO] Nettoyage terminé
+[2025-10-05 20:32:51] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:32:51] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:32:51] [INFO] Date: 2025-10-05 20:32:51
+[2025-10-05 20:32:51] [INFO] Utilisateur: root
+[2025-10-05 20:32:51] [INFO] Validation des prérequis système...
+[2025-10-05 20:32:51] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:32:51] [INFO] Répertoire temporaire: /tmp/tmp.4nKHJ6RATB
+[2025-10-05 20:32:51] [INFO] === Début du monitoring système ===
+[2025-10-05 20:32:51] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:32:51] [INFO] Utilisation CPU: 6%
+[2025-10-05 20:32:51] [SUCCESS] CPU: 6% - Normal
+[2025-10-05 20:32:51] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:32:51] [INFO] Mémoire: 10057MB / 15719MB (63%)
+[2025-10-05 20:32:51] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 20:32:51] [INFO] Nettoyage en cours...
+[2025-10-05 20:32:51] [INFO] Répertoire temporaire supprimé: /tmp/tmp.4nKHJ6RATB
+[2025-10-05 20:32:51] [INFO] Nettoyage terminé
+[2025-10-05 20:40:21] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:40:21] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:40:21] [INFO] Date: 2025-10-05 20:40:21
+[2025-10-05 20:40:21] [INFO] Utilisateur: root
+[2025-10-05 20:40:21] [INFO] Validation des prérequis système...
+[2025-10-05 20:40:21] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:40:21] [INFO] Répertoire temporaire: /tmp/tmp.cZPW7UYjuI
+[2025-10-05 20:40:21] [INFO] === Début du monitoring système ===
+[2025-10-05 20:40:21] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:40:21] [INFO] Utilisation CPU: 7%
+[2025-10-05 20:40:21] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 20:40:21] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:40:22] [INFO] Mémoire: 9689MB / 15719MB (61%)
+[2025-10-05 20:40:22] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 20:40:22] [INFO] SWAP: 1805MB / 12287MB (14%)
+[2025-10-05 20:40:22] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 20:40:22] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:40:22] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:40:22] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:40:22] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:40:22] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:40:22] [INFO] Surveillance de la charge système...
+[2025-10-05 20:40:22] [INFO] Load Average: 1.04 (CPU: 12)
+[2025-10-05 20:40:22] [SUCCESS] Charge système: 1.04 - Normal
+[2025-10-05 20:40:22] [INFO] Nombre de processus: 434
+[2025-10-05 20:40:22] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:40:22] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:40:22] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:40:22] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:40:22] [INFO] Nettoyage en cours...
+[2025-10-05 20:40:22] [INFO] Répertoire temporaire supprimé: /tmp/tmp.cZPW7UYjuI
+[2025-10-05 20:40:22] [INFO] Nettoyage terminé
+[2025-10-05 20:47:14] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:47:14] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:47:14] [INFO] Date: 2025-10-05 20:47:14
+[2025-10-05 20:47:14] [INFO] Utilisateur: root
+[2025-10-05 20:47:14] [INFO] Validation des prérequis système...
+[2025-10-05 20:47:14] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:47:14] [INFO] Répertoire temporaire: /tmp/tmp.818EQA4SgE
+[2025-10-05 20:47:14] [INFO] === Début du monitoring système ===
+[2025-10-05 20:47:14] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:47:15] [INFO] Utilisation CPU: 14%
+[2025-10-05 20:47:15] [SUCCESS] CPU: 14% - Normal
+[2025-10-05 20:47:15] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:47:15] [INFO] Mémoire: 9738MB / 15719MB (61%)
+[2025-10-05 20:47:15] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 20:47:15] [INFO] SWAP: 1805MB / 12287MB (14%)
+[2025-10-05 20:47:15] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 20:47:15] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:47:15] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:47:15] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:47:15] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:47:15] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:47:15] [INFO] Surveillance de la charge système...
+[2025-10-05 20:47:15] [INFO] Load Average: 1.03 (CPU: 12)
+[2025-10-05 20:47:15] [SUCCESS] Charge système: 1.03 - Normal
+[2025-10-05 20:47:15] [INFO] Nombre de processus: 432
+[2025-10-05 20:47:15] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:47:15] [INFO] === Début du monitoring des processus ===
+[2025-10-05 20:47:15] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 20:47:15] [INFO] Top 10 processus CPU:
+[2025-10-05 20:47:15] [INFO]   PID:1089688 User:mohamed+ CPU:10.0% MEM:2.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:47:15] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:47:15] [INFO]   PID:1092335 User:mohamed+ CPU:7.2% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:47:15] [INFO]   PID:1116202 User:root CPU:5.0% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 20:47:15] [INFO]   PID:1049865 User:mohamed+ CPU:2.9% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:47:15] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 20:47:15] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:47:15] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:47:15] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 20:47:15] [INFO]   PID:1092294 User:mohamed+ CPU:2.2% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 20:47:15] [INFO] Top 10 processus Mémoire:
+[2025-10-05 20:47:15] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:47:15] [INFO]   PID:1049865 User:mohamed+ CPU:2.9% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:47:15] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:47:15] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:3.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:47:15] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:47:15] [INFO]   PID:1088724 User:mohamed+ CPU:0.7% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 20:47:15] [INFO]   PID:1089688 User:mohamed+ CPU:10.0% MEM:2.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:47:15] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 20:47:15] [INFO]   PID:1092335 User:mohamed+ CPU:7.2% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:47:15] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:47:15] [INFO] Recherche de processus zombies...
+[2025-10-05 20:47:15] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 20:47:15] [INFO] Surveillance du processus: nginx
+[2025-10-05 20:47:15] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 20:47:15] [INFO] Surveillance du processus: mysql
+[2025-10-05 20:47:15] [ERROR] Processus mysql non trouvé
+[2025-10-05 20:47:15] [INFO] Surveillance du processus: apache2
+[2025-10-05 20:47:15] [ERROR] Processus apache2 non trouvé
+[2025-10-05 20:47:15] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 20:47:15] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:47:15] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:47:15] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:47:15] [INFO] Nettoyage en cours...
+[2025-10-05 20:47:15] [INFO] Répertoire temporaire supprimé: /tmp/tmp.818EQA4SgE
+[2025-10-05 20:47:15] [INFO] Nettoyage terminé
+[2025-10-05 20:52:59] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:52:59] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:52:59] [INFO] Date: 2025-10-05 20:52:59
+[2025-10-05 20:52:59] [INFO] Utilisateur: root
+[2025-10-05 20:52:59] [INFO] Validation des prérequis système...
+[2025-10-05 20:52:59] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:52:59] [INFO] Répertoire temporaire: /tmp/tmp.HG3CaF16Ya
+[2025-10-05 20:52:59] [INFO] === Début du monitoring système ===
+[2025-10-05 20:52:59] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:52:59] [INFO] Utilisation CPU: 7%
+[2025-10-05 20:52:59] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 20:52:59] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:52:59] [INFO] Mémoire: 9947MB / 15719MB (63%)
+[2025-10-05 20:52:59] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 20:52:59] [INFO] SWAP: 1805MB / 12287MB (14%)
+[2025-10-05 20:52:59] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 20:52:59] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:52:59] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:52:59] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:52:59] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:52:59] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:52:59] [INFO] Surveillance de la charge système...
+[2025-10-05 20:52:59] [INFO] Load Average: 0.38 (CPU: 12)
+[2025-10-05 20:52:59] [SUCCESS] Charge système: 0.38 - Normal
+[2025-10-05 20:53:00] [INFO] Nombre de processus: 435
+[2025-10-05 20:53:00] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:53:00] [INFO] === Début du monitoring des processus ===
+[2025-10-05 20:53:00] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 20:53:00] [INFO] Top 10 processus CPU:
+[2025-10-05 20:53:00] [INFO]   PID:1119480 User:root CPU:100% MEM:0.0% CMD:ps aux 
+[2025-10-05 20:53:00] [INFO]   PID:1119099 User:mohamed+ CPU:13.4% MEM:1.5% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 20:53:00] [INFO]   PID:1089688 User:mohamed+ CPU:9.4% MEM:2.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:00] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:53:00] [INFO]   PID:1092335 User:mohamed+ CPU:7.4% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:53:00] [INFO]   PID:1119255 User:root CPU:6.2% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 20:53:00] [INFO]   PID:1049865 User:mohamed+ CPU:2.9% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:00] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 20:53:00] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:53:00] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:53:00] [INFO] Top 10 processus Mémoire:
+[2025-10-05 20:53:00] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:53:00] [INFO]   PID:1049865 User:mohamed+ CPU:2.9% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:00] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:53:00] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:3.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:00] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:53:00] [INFO]   PID:1088724 User:mohamed+ CPU:0.7% MEM:2.6% CMD:/opt/google/chrome/chrome 
+[2025-10-05 20:53:00] [INFO]   PID:1089688 User:mohamed+ CPU:9.4% MEM:2.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:00] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 20:53:00] [INFO]   PID:1092335 User:mohamed+ CPU:7.4% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:53:00] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:00] [INFO] Recherche de processus zombies...
+[2025-10-05 20:53:00] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 20:53:00] [INFO] Surveillance du processus: nginx
+[2025-10-05 20:53:00] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 20:53:00] [INFO] Surveillance du processus: postgresql
+[2025-10-05 20:53:00] [ERROR] Processus postgresql non trouvé
+[2025-10-05 20:53:00] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 20:53:00] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:53:00] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:53:00] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:53:00] [INFO] Nettoyage en cours...
+[2025-10-05 20:53:00] [INFO] Répertoire temporaire supprimé: /tmp/tmp.HG3CaF16Ya
+[2025-10-05 20:53:00] [INFO] Nettoyage terminé
+[2025-10-05 20:53:15] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:53:15] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:53:15] [INFO] Date: 2025-10-05 20:53:15
+[2025-10-05 20:53:15] [INFO] Utilisateur: root
+[2025-10-05 20:53:15] [INFO] Validation des prérequis système...
+[2025-10-05 20:53:15] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:53:15] [INFO] Répertoire temporaire: /tmp/tmp.qfuFhIPRBn
+[2025-10-05 20:53:15] [INFO] === Début du monitoring système ===
+[2025-10-05 20:53:15] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:53:16] [INFO] Utilisation CPU: 7%
+[2025-10-05 20:53:16] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 20:53:16] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:53:16] [INFO] Mémoire: 9909MB / 15719MB (63%)
+[2025-10-05 20:53:16] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 20:53:16] [INFO] SWAP: 1805MB / 12287MB (14%)
+[2025-10-05 20:53:16] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 20:53:16] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:53:16] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:53:16] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:53:16] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:53:16] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:53:16] [INFO] Surveillance de la charge système...
+[2025-10-05 20:53:16] [INFO] Load Average: 0.50 (CPU: 12)
+[2025-10-05 20:53:16] [SUCCESS] Charge système: 0.50 - Normal
+[2025-10-05 20:53:16] [INFO] Nombre de processus: 435
+[2025-10-05 20:53:16] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:53:16] [INFO] === Début du monitoring des processus ===
+[2025-10-05 20:53:16] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 20:53:16] [INFO] Top 10 processus CPU:
+[2025-10-05 20:53:16] [INFO]   PID:1089688 User:mohamed+ CPU:9.4% MEM:2.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:16] [INFO]   PID:1119099 User:mohamed+ CPU:8.2% MEM:1.3% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 20:53:16] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:53:16] [INFO]   PID:1092335 User:mohamed+ CPU:7.4% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:53:16] [INFO]   PID:1120098 User:root CPU:4.4% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 20:53:16] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:16] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 20:53:16] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:53:16] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:53:16] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 20:53:16] [INFO] Top 10 processus Mémoire:
+[2025-10-05 20:53:16] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:53:16] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:16] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:53:16] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:3.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:16] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:53:16] [INFO]   PID:1088724 User:mohamed+ CPU:0.7% MEM:2.6% CMD:/opt/google/chrome/chrome 
+[2025-10-05 20:53:16] [INFO]   PID:1089688 User:mohamed+ CPU:9.4% MEM:2.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:16] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 20:53:16] [INFO]   PID:1092335 User:mohamed+ CPU:7.4% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:53:16] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:53:16] [INFO] Recherche de processus zombies...
+[2025-10-05 20:53:16] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 20:53:16] [INFO] Surveillance du processus: nginx
+[2025-10-05 20:53:16] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 20:53:16] [INFO] Surveillance du processus: postgresql
+[2025-10-05 20:53:16] [ERROR] Processus postgresql non trouvé
+[2025-10-05 20:53:16] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 20:53:16] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:53:16] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:53:16] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:53:16] [INFO] Nettoyage en cours...
+[2025-10-05 20:53:16] [INFO] Répertoire temporaire supprimé: /tmp/tmp.qfuFhIPRBn
+[2025-10-05 20:53:16] [INFO] Nettoyage terminé
+[2025-10-05 20:58:52] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:58:52] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:58:52] [INFO] Date: 2025-10-05 20:58:52
+[2025-10-05 20:58:52] [INFO] Utilisateur: root
+[2025-10-05 20:58:52] [INFO] Validation des prérequis système...
+[2025-10-05 20:58:52] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:58:52] [INFO] Répertoire temporaire: /tmp/tmp.JZ3Fnjqfp5
+[2025-10-05 20:58:52] [INFO] === Début du monitoring système ===
+[2025-10-05 20:58:52] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:58:52] [INFO] Utilisation CPU: 5%
+[2025-10-05 20:58:52] [SUCCESS] CPU: 5% - Normal
+[2025-10-05 20:58:52] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:58:52] [INFO] Mémoire: 9962MB / 15719MB (63%)
+[2025-10-05 20:58:52] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 20:58:52] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 20:58:52] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 20:58:52] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:58:52] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:58:52] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:58:53] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:58:53] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:58:53] [INFO] Surveillance de la charge système...
+[2025-10-05 20:58:53] [INFO] Load Average: 0.94 (CPU: 12)
+[2025-10-05 20:58:53] [SUCCESS] Charge système: 0.94 - Normal
+[2025-10-05 20:58:53] [INFO] Nombre de processus: 428
+[2025-10-05 20:58:53] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:58:53] [INFO] === Début du monitoring des processus ===
+[2025-10-05 20:58:53] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 20:58:53] [INFO] Top 10 processus CPU:
+[2025-10-05 20:58:53] [INFO]   PID:1122805 User:mohamed+ CPU:13.2% MEM:1.5% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 20:58:53] [INFO]   PID:1089688 User:mohamed+ CPU:8.9% MEM:2.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:58:53] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:58:53] [INFO]   PID:1092335 User:mohamed+ CPU:7.2% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:58:53] [INFO]   PID:1122942 User:root CPU:5.8% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 20:58:53] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:58:53] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 20:58:53] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:58:53] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:58:53] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 20:58:53] [INFO] Top 10 processus Mémoire:
+[2025-10-05 20:58:53] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:58:53] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:58:53] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:4.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:58:53] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:58:53] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:58:53] [INFO]   PID:1088724 User:mohamed+ CPU:0.7% MEM:2.6% CMD:/opt/google/chrome/chrome 
+[2025-10-05 20:58:53] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 20:58:53] [INFO]   PID:1092335 User:mohamed+ CPU:7.2% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:58:53] [INFO]   PID:1089688 User:mohamed+ CPU:8.9% MEM:2.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:58:53] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:58:53] [INFO] Recherche de processus zombies...
+[2025-10-05 20:58:53] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 20:58:53] [INFO] Surveillance du processus: nginx
+[2025-10-05 20:58:53] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 20:58:53] [INFO] Surveillance du processus: postgres
+[2025-10-05 20:58:53] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 20:58:53] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 20:58:53] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:58:53] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:58:53] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:58:53] [INFO] Nettoyage en cours...
+[2025-10-05 20:58:53] [INFO] Répertoire temporaire supprimé: /tmp/tmp.JZ3Fnjqfp5
+[2025-10-05 20:58:53] [INFO] Nettoyage terminé
+[2025-10-05 20:59:48] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 20:59:48] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 20:59:48] [INFO] Date: 2025-10-05 20:59:48
+[2025-10-05 20:59:48] [INFO] Utilisateur: root
+[2025-10-05 20:59:48] [INFO] Validation des prérequis système...
+[2025-10-05 20:59:48] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 20:59:48] [INFO] Répertoire temporaire: /tmp/tmp.uDrEReTPwj
+[2025-10-05 20:59:48] [INFO] === Début du monitoring système ===
+[2025-10-05 20:59:48] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 20:59:48] [INFO] Utilisation CPU: 5%
+[2025-10-05 20:59:48] [SUCCESS] CPU: 5% - Normal
+[2025-10-05 20:59:48] [INFO] Surveillance de la mémoire...
+[2025-10-05 20:59:48] [INFO] Mémoire: 10023MB / 15719MB (63%)
+[2025-10-05 20:59:48] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 20:59:48] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 20:59:48] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 20:59:48] [INFO] Surveillance de l'espace disque...
+[2025-10-05 20:59:48] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 20:59:48] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 20:59:48] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 20:59:48] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 20:59:48] [INFO] Surveillance de la charge système...
+[2025-10-05 20:59:48] [INFO] Load Average: 0.76 (CPU: 12)
+[2025-10-05 20:59:48] [SUCCESS] Charge système: 0.76 - Normal
+[2025-10-05 20:59:48] [INFO] Nombre de processus: 427
+[2025-10-05 20:59:48] [SUCCESS] Monitoring système terminé
+[2025-10-05 20:59:48] [INFO] === Début du monitoring des processus ===
+[2025-10-05 20:59:48] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 20:59:48] [INFO] Top 10 processus CPU:
+[2025-10-05 20:59:48] [INFO]   PID:1089688 User:mohamed+ CPU:8.9% MEM:2.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:59:48] [INFO]   PID:1123840 User:mohamed+ CPU:8.6% MEM:1.6% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 20:59:48] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.7% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:59:48] [INFO]   PID:1092335 User:mohamed+ CPU:7.2% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:59:48] [INFO]   PID:1124055 User:root CPU:5.8% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 20:59:48] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:59:48] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 20:59:48] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:59:48] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:59:48] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 20:59:48] [INFO] Top 10 processus Mémoire:
+[2025-10-05 20:59:48] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 20:59:48] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:59:48] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:4.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:59:48] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.7% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 20:59:48] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 20:59:48] [INFO]   PID:1088724 User:mohamed+ CPU:0.7% MEM:2.6% CMD:/opt/google/chrome/chrome 
+[2025-10-05 20:59:48] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 20:59:48] [INFO]   PID:1092335 User:mohamed+ CPU:7.2% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 20:59:48] [INFO]   PID:1089688 User:mohamed+ CPU:8.9% MEM:2.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:59:48] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 20:59:48] [INFO] Recherche de processus zombies...
+[2025-10-05 20:59:49] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 20:59:49] [INFO] Surveillance du processus: nginx
+[2025-10-05 20:59:49] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 20:59:49] [INFO] Surveillance du processus: postgres
+[2025-10-05 20:59:49] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 20:59:49] [INFO] Surveillance du processus: docker
+[2025-10-05 20:59:49] [ERROR] Processus docker non trouvé
+[2025-10-05 20:59:49] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 20:59:49] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 20:59:49] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 20:59:49] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 20:59:49] [INFO] Nettoyage en cours...
+[2025-10-05 20:59:49] [INFO] Répertoire temporaire supprimé: /tmp/tmp.uDrEReTPwj
+[2025-10-05 20:59:49] [INFO] Nettoyage terminé
+[2025-10-05 21:02:30] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:02:30] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:02:30] [INFO] Date: 2025-10-05 21:02:30
+[2025-10-05 21:02:30] [INFO] Utilisateur: root
+[2025-10-05 21:02:30] [INFO] Validation des prérequis système...
+[2025-10-05 21:02:30] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:02:30] [INFO] Répertoire temporaire: /tmp/tmp.p8F21qOSqH
+[2025-10-05 21:02:30] [INFO] === Début du monitoring système ===
+[2025-10-05 21:02:30] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:02:30] [INFO] Utilisation CPU: 5%
+[2025-10-05 21:02:30] [SUCCESS] CPU: 5% - Normal
+[2025-10-05 21:02:30] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:02:30] [INFO] Mémoire: 9937MB / 15719MB (63%)
+[2025-10-05 21:02:30] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 21:02:30] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 21:02:30] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:02:30] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:02:30] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:02:30] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:02:30] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:02:30] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:02:30] [INFO] Surveillance de la charge système...
+[2025-10-05 21:02:30] [INFO] Load Average: 1.09 (CPU: 12)
+[2025-10-05 21:02:30] [SUCCESS] Charge système: 1.09 - Normal
+[2025-10-05 21:02:30] [INFO] Nombre de processus: 435
+[2025-10-05 21:02:30] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:02:30] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:02:30] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:02:30] [INFO] Top 10 processus CPU:
+[2025-10-05 21:02:30] [INFO]   PID:1089688 User:mohamed+ CPU:8.7% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:02:30] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.6% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:02:30] [INFO]   PID:1092335 User:mohamed+ CPU:7.5% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:02:30] [INFO]   PID:1125802 User:root CPU:4.7% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:02:30] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:02:31] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:02:31] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:02:31] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:02:31] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:02:31] [INFO]   PID:1092294 User:mohamed+ CPU:2.3% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:02:31] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:02:31] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.5% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:02:31] [INFO]   PID:1049865 User:mohamed+ CPU:3.0% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:02:31] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:4.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:02:31] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.6% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:02:31] [INFO]   PID:1068792 User:mohamed+ CPU:2.7% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:02:31] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.6% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:02:31] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:02:31] [INFO]   PID:1089688 User:mohamed+ CPU:8.7% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:02:31] [INFO]   PID:1092335 User:mohamed+ CPU:7.5% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:02:31] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:02:31] [INFO] Recherche de processus zombies...
+[2025-10-05 21:02:31] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:02:31] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:02:31] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:02:31] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:02:31] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:02:31] [INFO] Surveillance du processus: docker
+[2025-10-05 21:02:31] [ERROR] Processus docker non trouvé
+[2025-10-05 21:02:31] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:02:31] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:02:31] [INFO] Vérification des services critiques...
+[2025-10-05 21:02:31] [ERROR] Service ssh: INACTIF
+[2025-10-05 21:02:31] [WARNING] Tentative de redémarrage du service: ssh
+[2025-10-05 21:02:31] [INFO] Tentative 1/3 pour ssh
+[2025-10-05 21:02:31] [INFO] Nettoyage en cours...
+[2025-10-05 21:02:31] [INFO] Répertoire temporaire supprimé: /tmp/tmp.p8F21qOSqH
+[2025-10-05 21:02:31] [INFO] Nettoyage terminé
+[2025-10-05 21:06:08] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:06:08] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:06:08] [INFO] Date: 2025-10-05 21:06:08
+[2025-10-05 21:06:08] [INFO] Utilisateur: mohamed-amine-haouat
+[2025-10-05 21:06:08] [INFO] Validation des prérequis système...
+[2025-10-05 21:06:08] [WARNING] Script non exécuté en root - certaines fonctionnalités limitées
+[2025-10-05 21:06:08] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:06:08] [INFO] Répertoire temporaire: /tmp/tmp.6PNmb8USOM
+[2025-10-05 21:06:08] [INFO] === Début du monitoring système ===
+[2025-10-05 21:06:08] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:06:09] [INFO] Utilisation CPU: 7%
+[2025-10-05 21:06:09] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 21:06:09] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:06:09] [INFO] Mémoire: 9796MB / 15719MB (62%)
+[2025-10-05 21:06:09] [SUCCESS] Mémoire: 62% - Normal
+[2025-10-05 21:06:09] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 21:06:09] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:06:09] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:06:09] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:06:09] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:06:09] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:06:09] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:06:09] [INFO] Surveillance de la charge système...
+[2025-10-05 21:06:09] [INFO] Load Average: 0.56 (CPU: 12)
+[2025-10-05 21:06:09] [SUCCESS] Charge système: 0.56 - Normal
+[2025-10-05 21:06:09] [INFO] Nombre de processus: 426
+[2025-10-05 21:06:09] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:06:09] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:06:09] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:06:09] [INFO] Top 10 processus CPU:
+[2025-10-05 21:06:09] [INFO]   PID:1089688 User:mohamed+ CPU:8.4% MEM:2.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:06:09] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.7% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:06:09] [INFO]   PID:1128071 User:mohamed+ CPU:7.4% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:06:09] [INFO]   PID:1092335 User:mohamed+ CPU:7.3% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:06:09] [INFO]   PID:1049865 User:mohamed+ CPU:3.1% MEM:6.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:06:09] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:06:09] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:06:09] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:06:09] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:1.0% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:06:09] [INFO]   PID:1092294 User:mohamed+ CPU:2.2% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:06:09] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:06:09] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:06:09] [INFO]   PID:1049865 User:mohamed+ CPU:3.1% MEM:6.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:06:09] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.7% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:06:09] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:3.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:06:09] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:06:09] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:06:09] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:06:09] [INFO]   PID:1092335 User:mohamed+ CPU:7.3% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:06:09] [INFO]   PID:1089688 User:mohamed+ CPU:8.4% MEM:2.2% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:06:09] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:06:09] [INFO] Recherche de processus zombies...
+[2025-10-05 21:06:09] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:06:09] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:06:09] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:06:09] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:06:09] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:06:09] [INFO] Surveillance du processus: docker
+[2025-10-05 21:06:09] [ERROR] Processus docker non trouvé
+[2025-10-05 21:06:10] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:06:10] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:06:10] [INFO] Vérification des services critiques...
+[2025-10-05 21:06:10] [ERROR] Service ssh: INACTIF
+[2025-10-05 21:06:10] [WARNING] Tentative de redémarrage du service: ssh
+[2025-10-05 21:06:10] [INFO] Tentative 1/3 pour ssh
+[2025-10-05 21:06:10] [WARNING] Permissions root requises pour redémarrer ssh
+[2025-10-05 21:06:10] [INFO] Nettoyage en cours...
+[2025-10-05 21:06:10] [INFO] Répertoire temporaire supprimé: /tmp/tmp.6PNmb8USOM
+[2025-10-05 21:06:10] [INFO] Nettoyage terminé
+[2025-10-05 21:12:11] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:12:11] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:12:11] [INFO] Date: 2025-10-05 21:12:11
+[2025-10-05 21:12:11] [INFO] Utilisateur: root
+[2025-10-05 21:12:11] [INFO] Validation des prérequis système...
+[2025-10-05 21:12:11] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:12:11] [INFO] Répertoire temporaire: /tmp/tmp.tUp8GP9UU7
+[2025-10-05 21:12:11] [INFO] === Début du monitoring système ===
+[2025-10-05 21:12:11] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:12:11] [INFO] Utilisation CPU: 6%
+[2025-10-05 21:12:11] [SUCCESS] CPU: 6% - Normal
+[2025-10-05 21:12:11] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:12:11] [INFO] Mémoire: 9696MB / 15719MB (61%)
+[2025-10-05 21:12:11] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 21:12:11] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 21:12:11] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:12:11] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:12:11] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:12:11] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:12:11] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:12:11] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:12:11] [INFO] Surveillance de la charge système...
+[2025-10-05 21:12:11] [INFO] Load Average: 0.96 (CPU: 12)
+[2025-10-05 21:12:11] [SUCCESS] Charge système: 0.96 - Normal
+[2025-10-05 21:12:11] [INFO] Nombre de processus: 433
+[2025-10-05 21:12:11] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:12:11] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:12:11] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:12:11] [INFO] Top 10 processus CPU:
+[2025-10-05 21:12:11] [INFO]   PID:1089688 User:mohamed+ CPU:8.0% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:12:11] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:12:11] [INFO]   PID:1092335 User:mohamed+ CPU:7.3% MEM:2.1% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:12:11] [INFO]   PID:1131225 User:root CPU:5.8% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:12:11] [INFO]   PID:1049865 User:mohamed+ CPU:3.1% MEM:6.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:12:11] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:12:11] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:12:11] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:12:11] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:12:11] [INFO]   PID:1092294 User:mohamed+ CPU:2.2% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:12:11] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:12:11] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:12:11] [INFO]   PID:1049865 User:mohamed+ CPU:3.1% MEM:6.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:12:11] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:12:11] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:12:11] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:12:11] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:12:11] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:12:12] [INFO]   PID:1089688 User:mohamed+ CPU:8.0% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:12:12] [INFO]   PID:1092335 User:mohamed+ CPU:7.3% MEM:2.1% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:12:12] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:12:12] [INFO] Recherche de processus zombies...
+[2025-10-05 21:12:12] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:12:12] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:12:12] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:12:12] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:12:12] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:12:12] [INFO] Surveillance du processus: docker
+[2025-10-05 21:12:12] [ERROR] Processus docker non trouvé
+[2025-10-05 21:12:12] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:12:12] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:12:12] [INFO] Vérification des services critiques...
+[2025-10-05 21:12:12] [ERROR] Service ssh: INACTIF
+[2025-10-05 21:12:12] [WARNING] Tentative de redémarrage du service: ssh
+[2025-10-05 21:12:12] [INFO] Tentative 1/3 pour ssh
+[2025-10-05 21:12:12] [INFO] Nettoyage en cours...
+[2025-10-05 21:12:12] [INFO] Répertoire temporaire supprimé: /tmp/tmp.tUp8GP9UU7
+[2025-10-05 21:12:12] [INFO] Nettoyage terminé
+[2025-10-05 21:18:45] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:18:45] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:18:45] [INFO] Date: 2025-10-05 21:18:45
+[2025-10-05 21:18:45] [INFO] Utilisateur: root
+[2025-10-05 21:18:45] [INFO] Validation des prérequis système...
+[2025-10-05 21:18:45] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:18:45] [INFO] Répertoire temporaire: /tmp/tmp.g7mb4Ez8ia
+[2025-10-05 21:18:45] [INFO] === Début du monitoring système ===
+[2025-10-05 21:18:45] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:18:45] [INFO] Utilisation CPU: 6%
+[2025-10-05 21:18:45] [SUCCESS] CPU: 6% - Normal
+[2025-10-05 21:18:45] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:18:45] [INFO] Mémoire: 9918MB / 15719MB (63%)
+[2025-10-05 21:18:45] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 21:18:45] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 21:18:45] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:18:45] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:18:45] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:18:45] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:18:45] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:18:45] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:18:45] [INFO] Surveillance de la charge système...
+[2025-10-05 21:18:45] [INFO] Load Average: 1.70 (CPU: 12)
+[2025-10-05 21:18:45] [SUCCESS] Charge système: 1.70 - Normal
+[2025-10-05 21:18:45] [INFO] Nombre de processus: 435
+[2025-10-05 21:18:45] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:18:45] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:18:45] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:18:45] [INFO] Top 10 processus CPU:
+[2025-10-05 21:18:45] [INFO]   PID:1134457 User:mohamed+ CPU:20.1% MEM:1.6% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 21:18:45] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:18:45] [INFO]   PID:1089688 User:mohamed+ CPU:7.6% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:18:45] [INFO]   PID:1092335 User:mohamed+ CPU:7.1% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:18:45] [INFO]   PID:1134549 User:root CPU:6.1% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:18:45] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:18:45] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:18:45] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:18:45] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:18:45] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:18:45] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:18:45] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:18:45] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:18:45] [INFO]   PID:840859 User:mohamed+ CPU:0.6% MEM:3.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:18:45] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:18:45] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:18:45] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:18:45] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:18:45] [INFO]   PID:1089688 User:mohamed+ CPU:7.6% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:18:45] [INFO]   PID:1092335 User:mohamed+ CPU:7.1% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:18:45] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:18:45] [INFO] Recherche de processus zombies...
+[2025-10-05 21:18:46] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:18:46] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:18:46] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:18:46] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:18:46] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:18:46] [INFO] Surveillance du processus: docker
+[2025-10-05 21:18:46] [ERROR] Processus docker non trouvé
+[2025-10-05 21:18:46] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:18:46] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:18:46] [INFO] Vérification des services critiques...
+[2025-10-05 21:18:46] [ERROR] Service sshd: INACTIF
+[2025-10-05 21:18:46] [WARNING] Tentative de redémarrage du service: sshd
+[2025-10-05 21:18:46] [INFO] Tentative 1/3 pour sshd
+[2025-10-05 21:18:46] [INFO] Nettoyage en cours...
+[2025-10-05 21:18:46] [INFO] Répertoire temporaire supprimé: /tmp/tmp.g7mb4Ez8ia
+[2025-10-05 21:18:46] [INFO] Nettoyage terminé
+[2025-10-05 21:21:12] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:21:12] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:21:12] [INFO] Date: 2025-10-05 21:21:12
+[2025-10-05 21:21:12] [INFO] Utilisateur: root
+[2025-10-05 21:21:12] [INFO] Validation des prérequis système...
+[2025-10-05 21:21:12] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:21:12] [INFO] Répertoire temporaire: /tmp/tmp.lW5zrNMijF
+[2025-10-05 21:21:12] [INFO] === Début du monitoring système ===
+[2025-10-05 21:21:12] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:21:12] [INFO] Utilisation CPU: 7%
+[2025-10-05 21:21:12] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 21:21:12] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:21:12] [INFO] Mémoire: 9731MB / 15719MB (61%)
+[2025-10-05 21:21:12] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 21:21:12] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 21:21:12] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:21:12] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:21:12] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:21:12] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:21:12] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:21:12] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:21:12] [INFO] Surveillance de la charge système...
+[2025-10-05 21:21:12] [INFO] Load Average: 0.92 (CPU: 12)
+[2025-10-05 21:21:12] [SUCCESS] Charge système: 0.92 - Normal
+[2025-10-05 21:21:12] [INFO] Nombre de processus: 434
+[2025-10-05 21:21:12] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:21:12] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:21:12] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:21:12] [INFO] Top 10 processus CPU:
+[2025-10-05 21:21:12] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:21:12] [INFO]   PID:1089688 User:mohamed+ CPU:7.5% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:12] [INFO]   PID:1092335 User:mohamed+ CPU:7.0% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:21:12] [INFO]   PID:1137665 User:root CPU:6.0% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:21:12] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:12] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:21:12] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:21:12] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:21:12] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:21:12] [INFO]   PID:1092294 User:mohamed+ CPU:2.1% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:21:12] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:21:13] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:21:13] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:13] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:13] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:21:13] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:21:13] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:21:13] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:21:13] [INFO]   PID:1089688 User:mohamed+ CPU:7.5% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:13] [INFO]   PID:1092335 User:mohamed+ CPU:7.0% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:21:13] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:13] [INFO] Recherche de processus zombies...
+[2025-10-05 21:21:13] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:21:13] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:21:13] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:21:13] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:21:13] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:21:13] [INFO] Surveillance du processus: docker
+[2025-10-05 21:21:13] [ERROR] Processus docker non trouvé
+[2025-10-05 21:21:13] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:21:13] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:21:13] [INFO] Vérification des services critiques...
+[2025-10-05 21:21:13] [ERROR] Service ssh: INACTIF
+[2025-10-05 21:21:13] [WARNING] Tentative de redémarrage du service: ssh
+[2025-10-05 21:21:13] [INFO] Tentative 1/3 pour ssh
+[2025-10-05 21:21:13] [INFO] Nettoyage en cours...
+[2025-10-05 21:21:13] [INFO] Répertoire temporaire supprimé: /tmp/tmp.lW5zrNMijF
+[2025-10-05 21:21:13] [INFO] Nettoyage terminé
+[2025-10-05 21:21:44] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:21:44] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:21:44] [INFO] Date: 2025-10-05 21:21:44
+[2025-10-05 21:21:44] [INFO] Utilisateur: root
+[2025-10-05 21:21:44] [INFO] Validation des prérequis système...
+[2025-10-05 21:21:44] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:21:44] [INFO] Répertoire temporaire: /tmp/tmp.WeFchXXyRT
+[2025-10-05 21:21:44] [INFO] === Début du monitoring système ===
+[2025-10-05 21:21:44] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:21:44] [INFO] Utilisation CPU: 8%
+[2025-10-05 21:21:44] [SUCCESS] CPU: 8% - Normal
+[2025-10-05 21:21:44] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:21:44] [INFO] Mémoire: 9683MB / 15719MB (61%)
+[2025-10-05 21:21:44] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 21:21:44] [INFO] SWAP: 1804MB / 12287MB (14%)
+[2025-10-05 21:21:44] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:21:44] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:21:44] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:21:44] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:21:44] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:21:44] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:21:44] [INFO] Surveillance de la charge système...
+[2025-10-05 21:21:44] [INFO] Load Average: 1.05 (CPU: 12)
+[2025-10-05 21:21:44] [SUCCESS] Charge système: 1.05 - Normal
+[2025-10-05 21:21:44] [INFO] Nombre de processus: 433
+[2025-10-05 21:21:44] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:21:44] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:21:44] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:21:44] [INFO] Top 10 processus CPU:
+[2025-10-05 21:21:44] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:21:44] [INFO]   PID:1089688 User:mohamed+ CPU:7.4% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:45] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:21:45] [INFO]   PID:1138654 User:root CPU:5.7% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:21:45] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:45] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:21:45] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:21:45] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:21:45] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:21:45] [INFO]   PID:1092294 User:mohamed+ CPU:2.1% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:21:45] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:21:45] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:21:45] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:45] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:45] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:21:45] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:21:45] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:21:45] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:21:45] [INFO]   PID:1089688 User:mohamed+ CPU:7.4% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:45] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:21:45] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:21:45] [INFO] Recherche de processus zombies...
+[2025-10-05 21:21:45] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:21:45] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:21:45] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:21:45] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:21:45] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:21:45] [INFO] Surveillance du processus: docker
+[2025-10-05 21:21:45] [ERROR] Processus docker non trouvé
+[2025-10-05 21:21:45] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:21:45] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:21:45] [INFO] Vérification des services critiques...
+[2025-10-05 21:21:45] [SUCCESS] Service ssh: ACTIF
+[2025-10-05 21:21:45] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:21:45] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:21:45] [INFO] Analyse des logs de services...
+[2025-10-05 21:21:45] [SUCCESS] Aucune erreur détectée dans les logs récents
+[2025-10-05 21:21:45] [SUCCESS] Monitoring des services terminé
+[2025-10-05 21:21:45] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 21:21:45] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 21:21:45] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 21:21:45] [INFO] Nettoyage en cours...
+[2025-10-05 21:21:46] [INFO] Répertoire temporaire supprimé: /tmp/tmp.WeFchXXyRT
+[2025-10-05 21:21:46] [INFO] Nettoyage terminé
+[2025-10-05 21:22:24] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:22:24] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:22:24] [INFO] Date: 2025-10-05 21:22:24
+[2025-10-05 21:22:24] [INFO] Utilisateur: root
+[2025-10-05 21:22:24] [INFO] Validation des prérequis système...
+[2025-10-05 21:22:24] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:22:24] [INFO] Répertoire temporaire: /tmp/tmp.C27hAjfg65
+[2025-10-05 21:22:24] [INFO] === Début du monitoring système ===
+[2025-10-05 21:22:24] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:22:25] [INFO] Utilisation CPU: 5%
+[2025-10-05 21:22:25] [SUCCESS] CPU: 5% - Normal
+[2025-10-05 21:22:25] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:22:25] [INFO] Mémoire: 9671MB / 15719MB (61%)
+[2025-10-05 21:22:25] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 21:22:25] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:22:25] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:22:25] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:22:25] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:22:25] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:22:25] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:22:25] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:22:25] [INFO] Surveillance de la charge système...
+[2025-10-05 21:22:25] [INFO] Load Average: 0.76 (CPU: 12)
+[2025-10-05 21:22:25] [SUCCESS] Charge système: 0.76 - Normal
+[2025-10-05 21:22:25] [INFO] Nombre de processus: 431
+[2025-10-05 21:22:25] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:22:25] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:22:25] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:22:25] [INFO] Top 10 processus CPU:
+[2025-10-05 21:22:25] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:22:25] [INFO]   PID:1089688 User:mohamed+ CPU:7.4% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:22:25] [INFO]   PID:1139760 User:root CPU:7.2% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:22:25] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:22:25] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:22:25] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:22:25] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:22:25] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:22:25] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:22:25] [INFO]   PID:1092294 User:mohamed+ CPU:2.1% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:22:25] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:22:25] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:22:25] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:22:25] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:22:25] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:22:25] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:22:25] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:22:25] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:22:25] [INFO]   PID:1089688 User:mohamed+ CPU:7.4% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:22:25] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:22:25] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:22:25] [INFO] Recherche de processus zombies...
+[2025-10-05 21:22:25] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:22:25] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:22:25] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:22:25] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:22:25] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:22:25] [INFO] Surveillance du processus: docker
+[2025-10-05 21:22:26] [ERROR] Processus docker non trouvé
+[2025-10-05 21:22:26] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:22:26] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:22:26] [INFO] Vérification des services critiques...
+[2025-10-05 21:22:26] [ERROR] Service ssh: INACTIF
+[2025-10-05 21:22:26] [WARNING] Tentative de redémarrage du service: ssh
+[2025-10-05 21:22:26] [INFO] Tentative 1/3 pour ssh
+[2025-10-05 21:22:26] [INFO] Nettoyage en cours...
+[2025-10-05 21:22:26] [INFO] Répertoire temporaire supprimé: /tmp/tmp.C27hAjfg65
+[2025-10-05 21:22:26] [INFO] Nettoyage terminé
+[2025-10-05 21:23:38] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:23:38] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:23:38] [INFO] Date: 2025-10-05 21:23:38
+[2025-10-05 21:23:38] [INFO] Utilisateur: root
+[2025-10-05 21:23:38] [INFO] Validation des prérequis système...
+[2025-10-05 21:23:38] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:23:38] [INFO] Répertoire temporaire: /tmp/tmp.WTVxODDFzR
+[2025-10-05 21:23:38] [INFO] === Début du monitoring système ===
+[2025-10-05 21:23:38] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:23:38] [INFO] Utilisation CPU: 7%
+[2025-10-05 21:23:38] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 21:23:38] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:23:38] [INFO] Mémoire: 9974MB / 15719MB (63%)
+[2025-10-05 21:23:38] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 21:23:38] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:23:38] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:23:38] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:23:38] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:23:38] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:23:38] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:23:38] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:23:38] [INFO] Surveillance de la charge système...
+[2025-10-05 21:23:38] [INFO] Load Average: 0.90 (CPU: 12)
+[2025-10-05 21:23:38] [SUCCESS] Charge système: 0.90 - Normal
+[2025-10-05 21:23:38] [INFO] Nombre de processus: 437
+[2025-10-05 21:23:38] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:23:38] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:23:38] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:23:38] [INFO] Top 10 processus CPU:
+[2025-10-05 21:23:38] [INFO]   PID:1141049 User:mohamed+ CPU:45.2% MEM:1.6% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 21:23:38] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:23:38] [INFO]   PID:1141103 User:root CPU:7.4% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:23:38] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:23:38] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:23:38] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:23:38] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:23:38] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:23:38] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:23:38] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:23:38] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:23:38] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:23:38] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:23:38] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:23:39] [INFO]   PID:515550 User:mohamed+ CPU:7.8% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:23:39] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:23:39] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:23:39] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:23:39] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:23:39] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:23:39] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:23:39] [INFO] Recherche de processus zombies...
+[2025-10-05 21:23:39] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:23:39] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:23:39] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:23:39] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:23:39] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:23:39] [INFO] Surveillance du processus: docker
+[2025-10-05 21:23:39] [ERROR] Processus docker non trouvé
+[2025-10-05 21:23:39] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:23:39] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:23:39] [INFO] Vérification des services critiques...
+[2025-10-05 21:23:39] [SUCCESS] Service ssh: ACTIF
+[2025-10-05 21:23:39] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:23:39] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:23:39] [INFO] Analyse des logs de services...
+[2025-10-05 21:23:39] [SUCCESS] Aucune erreur détectée dans les logs récents
+[2025-10-05 21:23:39] [SUCCESS] Monitoring des services terminé
+[2025-10-05 21:23:39] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 21:23:39] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 21:23:39] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 21:23:39] [INFO] Nettoyage en cours...
+[2025-10-05 21:23:39] [INFO] Répertoire temporaire supprimé: /tmp/tmp.WTVxODDFzR
+[2025-10-05 21:23:39] [INFO] Nettoyage terminé
+[2025-10-05 21:24:39] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:24:39] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:24:39] [INFO] Date: 2025-10-05 21:24:39
+[2025-10-05 21:24:39] [INFO] Utilisateur: root
+[2025-10-05 21:24:39] [INFO] Validation des prérequis système...
+[2025-10-05 21:24:39] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:24:39] [INFO] Répertoire temporaire: /tmp/tmp.XxFQ5EsQyV
+[2025-10-05 21:24:39] [INFO] === Début du monitoring système ===
+[2025-10-05 21:24:39] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:24:39] [INFO] Utilisation CPU: 6%
+[2025-10-05 21:24:39] [SUCCESS] CPU: 6% - Normal
+[2025-10-05 21:24:39] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:24:39] [INFO] Mémoire: 9754MB / 15719MB (62%)
+[2025-10-05 21:24:39] [SUCCESS] Mémoire: 62% - Normal
+[2025-10-05 21:24:39] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:24:39] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:24:39] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:24:39] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:24:39] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:24:39] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:24:39] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:24:39] [INFO] Surveillance de la charge système...
+[2025-10-05 21:24:39] [INFO] Load Average: 0.69 (CPU: 12)
+[2025-10-05 21:24:39] [SUCCESS] Charge système: 0.69 - Normal
+[2025-10-05 21:24:39] [INFO] Nombre de processus: 435
+[2025-10-05 21:24:39] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:24:39] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:24:39] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:24:39] [INFO] Top 10 processus CPU:
+[2025-10-05 21:24:39] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:24:39] [INFO]   PID:1142275 User:root CPU:7.5% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:24:39] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:24:39] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:24:39] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:24:39] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:24:39] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:24:39] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:24:39] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:24:39] [INFO]   PID:1092294 User:mohamed+ CPU:2.1% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:24:39] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:24:39] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:24:39] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:24:39] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:24:40] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:24:40] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:24:40] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:24:40] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:24:40] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:24:40] [INFO]   PID:1092335 User:mohamed+ CPU:6.9% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:24:40] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:24:40] [INFO] Recherche de processus zombies...
+[2025-10-05 21:24:40] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:24:40] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:24:40] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:24:40] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:24:40] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:24:40] [INFO] Surveillance du processus: docker
+[2025-10-05 21:24:40] [ERROR] Processus docker non trouvé
+[2025-10-05 21:24:40] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:24:40] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:24:40] [INFO] Vérification des services critiques...
+[2025-10-05 21:24:40] [ERROR] Service ssh: INACTIF
+[2025-10-05 21:24:40] [WARNING] Tentative de redémarrage du service: ssh
+[2025-10-05 21:24:40] [INFO] Tentative 1/3 pour ssh
+[2025-10-05 21:24:40] [INFO] Nettoyage en cours...
+[2025-10-05 21:24:40] [INFO] Répertoire temporaire supprimé: /tmp/tmp.XxFQ5EsQyV
+[2025-10-05 21:24:40] [INFO] Nettoyage terminé
+[2025-10-05 21:31:42] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:31:42] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:31:42] [INFO] Date: 2025-10-05 21:31:42
+[2025-10-05 21:31:42] [INFO] Utilisateur: root
+[2025-10-05 21:31:42] [INFO] Validation des prérequis système...
+[2025-10-05 21:31:42] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:31:42] [INFO] Répertoire temporaire: /tmp/tmp.OhPtrt3nCS
+[2025-10-05 21:31:42] [INFO] === Début du monitoring système ===
+[2025-10-05 21:31:42] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:31:42] [INFO] Utilisation CPU: 5%
+[2025-10-05 21:31:42] [SUCCESS] CPU: 5% - Normal
+[2025-10-05 21:31:42] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:31:42] [INFO] Mémoire: 9703MB / 15719MB (61%)
+[2025-10-05 21:31:42] [SUCCESS] Mémoire: 61% - Normal
+[2025-10-05 21:31:42] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:31:42] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:31:42] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:31:42] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:31:42] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:31:42] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:31:42] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:31:42] [INFO] Surveillance de la charge système...
+[2025-10-05 21:31:42] [INFO] Load Average: 0.43 (CPU: 12)
+[2025-10-05 21:31:42] [SUCCESS] Charge système: 0.43 - Normal
+[2025-10-05 21:31:42] [INFO] Nombre de processus: 432
+[2025-10-05 21:31:42] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:31:42] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:31:42] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:31:42] [INFO] Top 10 processus CPU:
+[2025-10-05 21:31:42] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:31:42] [INFO]   PID:1145735 User:root CPU:7.1% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:31:42] [INFO]   PID:1089688 User:mohamed+ CPU:6.9% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:31:42] [INFO]   PID:1092335 User:mohamed+ CPU:6.6% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:31:42] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.8% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:31:42] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:31:42] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:31:42] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:31:42] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:31:42] [INFO]   PID:1092294 User:mohamed+ CPU:2.0% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:31:42] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:31:42] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:31:42] [INFO]   PID:1049865 User:mohamed+ CPU:3.2% MEM:6.8% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:31:42] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:31:42] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:31:42] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:31:42] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:31:43] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:31:43] [INFO]   PID:1089688 User:mohamed+ CPU:6.9% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:31:43] [INFO]   PID:1092335 User:mohamed+ CPU:6.6% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:31:43] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:31:43] [INFO] Recherche de processus zombies...
+[2025-10-05 21:31:43] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:31:43] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:31:43] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:31:43] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:31:43] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:31:43] [INFO] Surveillance du processus: docker
+[2025-10-05 21:31:43] [ERROR] Processus docker non trouvé
+[2025-10-05 21:31:43] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:31:43] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:31:43] [INFO] Vérification des services critiques...
+[2025-10-05 21:31:43] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:31:43] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:31:43] [INFO] Analyse des logs de services...
+[2025-10-05 21:31:43] [SUCCESS] Aucune erreur détectée dans les logs récents
+[2025-10-05 21:31:43] [SUCCESS] Monitoring des services terminé
+[2025-10-05 21:31:43] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 21:31:43] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 21:31:43] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 21:31:43] [INFO] Nettoyage en cours...
+[2025-10-05 21:31:43] [INFO] Répertoire temporaire supprimé: /tmp/tmp.OhPtrt3nCS
+[2025-10-05 21:31:43] [INFO] Nettoyage terminé
+[2025-10-05 21:34:17] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:34:17] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:34:17] [INFO] Date: 2025-10-05 21:34:17
+[2025-10-05 21:34:17] [INFO] Utilisateur: root
+[2025-10-05 21:34:17] [INFO] Validation des prérequis système...
+[2025-10-05 21:34:17] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:34:17] [INFO] Répertoire temporaire: /tmp/tmp.Z1db5aTUHb
+[2025-10-05 21:34:17] [INFO] === Début du monitoring système ===
+[2025-10-05 21:34:17] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:34:17] [INFO] Utilisation CPU: 7%
+[2025-10-05 21:34:17] [SUCCESS] CPU: 7% - Normal
+[2025-10-05 21:34:17] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:34:17] [INFO] Mémoire: 9817MB / 15719MB (62%)
+[2025-10-05 21:34:17] [SUCCESS] Mémoire: 62% - Normal
+[2025-10-05 21:34:17] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:34:17] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:34:17] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:34:17] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:34:17] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:34:17] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:34:17] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:34:17] [INFO] Surveillance de la charge système...
+[2025-10-05 21:34:17] [INFO] Load Average: 0.48 (CPU: 12)
+[2025-10-05 21:34:17] [SUCCESS] Charge système: 0.48 - Normal
+[2025-10-05 21:34:17] [INFO] Nombre de processus: 433
+[2025-10-05 21:34:17] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:34:17] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:34:17] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:34:17] [INFO] Top 10 processus CPU:
+[2025-10-05 21:34:17] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:34:17] [INFO]   PID:1089688 User:mohamed+ CPU:6.8% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:34:17] [INFO]   PID:1092335 User:mohamed+ CPU:6.6% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:34:17] [INFO]   PID:1147556 User:root CPU:5.4% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:34:17] [INFO]   PID:1049865 User:mohamed+ CPU:3.3% MEM:6.7% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:34:17] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:34:17] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:34:17] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:34:17] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:34:17] [INFO]   PID:1092294 User:mohamed+ CPU:2.0% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:34:17] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:34:17] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:34:17] [INFO]   PID:1049865 User:mohamed+ CPU:3.3% MEM:6.7% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:34:17] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:34:17] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:34:17] [INFO]   PID:1068792 User:mohamed+ CPU:2.8% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:34:17] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:34:18] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.4% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:34:18] [INFO]   PID:1089688 User:mohamed+ CPU:6.8% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:34:18] [INFO]   PID:1092335 User:mohamed+ CPU:6.6% MEM:2.2% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:34:18] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:34:18] [INFO] Recherche de processus zombies...
+[2025-10-05 21:34:18] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:34:18] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:34:18] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:34:18] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:34:18] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:34:18] [INFO] Surveillance du processus: docker
+[2025-10-05 21:34:18] [ERROR] Processus docker non trouvé
+[2025-10-05 21:34:18] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:34:18] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:34:18] [INFO] Vérification des services critiques...
+[2025-10-05 21:34:18] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:34:18] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:34:18] [INFO] Analyse des logs de services...
+[2025-10-05 21:34:18] [SUCCESS] Aucune erreur détectée dans les logs récents
+[2025-10-05 21:34:18] [SUCCESS] Monitoring des services terminé
+[2025-10-05 21:34:18] [INFO] === Début du monitoring réseau ===
+[2025-10-05 21:34:18] [INFO] Test de connectivité réseau...
+[2025-10-05 21:34:18] [SUCCESS] Connectivité OK vers 8.8.8.8
+[2025-10-05 21:34:18] [SUCCESS] Connectivité OK vers 1.1.1.1
+[2025-10-05 21:34:18] [SUCCESS] Connectivité OK vers google.com
+[2025-10-05 21:34:18] [SUCCESS] Connectivité réseau: OK
+[2025-10-05 21:34:18] [INFO] Surveillance des interfaces réseau...
+[2025-10-05 21:34:18] [WARNING] Interface lo: UNKNOWN
+[2025-10-05 21:34:18] [WARNING] Interface enp0s31f6: DOWN
+[2025-10-05 21:34:18] [SUCCESS] Interface wlp113s0: UP (192.168.0.105/24 fe80::9326:aacf:96fe:90d7/64)
+[2025-10-05 21:34:18] [WARNING] Interface virbr0: DOWN
+[2025-10-05 21:34:18] [SUCCESS] Interface br-05e018b43d75: UP (172.18.0.1/16 fe80::c060:1fff:fef9:f15/64)
+[2025-10-05 21:34:18] [WARNING] Interface docker0: DOWN
+[2025-10-05 21:34:18] [SUCCESS] Interface veth3ff5f72@if2: UP (fe80::2852:aff:fe81:f0f3/64)
+[2025-10-05 21:34:18] [INFO] Scan des ports ouverts...
+[2025-10-05 21:34:18] [INFO] Nombre de ports en écoute: 16
+[2025-10-05 21:34:18] [INFO] Ports TCP en écoute:
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      200             127.0.0.1:5432       0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096              0.0.0.0:22         0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096              0.0.0.0:80         0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096        127.0.0.53%lo:53         0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      511             127.0.0.1:6463       0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096           127.0.0.54:53         0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096            127.0.0.1:631        0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      32          192.168.122.1:53         0.0.0.0:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096                 [::]:22            [::]:*
+[2025-10-05 21:34:18] [INFO]   tcp   LISTEN 0      4096   [::ffff:127.0.0.1]:63342            *:*
+[2025-10-05 21:34:18] [INFO] Analyse du trafic réseau...
+[2025-10-05 21:34:18] [INFO] Interface lo: RX=1606MB TX=1606MB
+[2025-10-05 21:34:18] [INFO] Interface wlp113s0: RX=48827MB TX=3066MB
+[2025-10-05 21:34:18] [INFO] Interface br-05e018b43d75: RX=0MB TX=8MB
+[2025-10-05 21:34:18] [INFO] Interface veth3ff5f72: RX=0MB TX=8MB
+[2025-10-05 21:34:18] [INFO] Connexions établies: 33
+[2025-10-05 21:34:18] [SUCCESS] Monitoring réseau terminé
+[2025-10-05 21:34:18] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 21:34:18] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 21:34:18] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 21:34:18] [INFO] Nettoyage en cours...
+[2025-10-05 21:34:18] [INFO] Répertoire temporaire supprimé: /tmp/tmp.Z1db5aTUHb
+[2025-10-05 21:34:18] [INFO] Nettoyage terminé
+[2025-10-05 21:40:22] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:40:22] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:40:22] [INFO] Date: 2025-10-05 21:40:22
+[2025-10-05 21:40:22] [INFO] Utilisateur: root
+[2025-10-05 21:40:22] [INFO] Validation des prérequis système...
+[2025-10-05 21:40:22] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:40:22] [INFO] Répertoire temporaire: /tmp/tmp.DfLZFQJN92
+[2025-10-05 21:40:22] [INFO] === Début du monitoring système ===
+[2025-10-05 21:40:22] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:40:22] [INFO] Utilisation CPU: 4%
+[2025-10-05 21:40:22] [SUCCESS] CPU: 4% - Normal
+[2025-10-05 21:40:22] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:40:22] [INFO] Mémoire: 10007MB / 15719MB (63%)
+[2025-10-05 21:40:22] [SUCCESS] Mémoire: 63% - Normal
+[2025-10-05 21:40:22] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:40:22] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:40:22] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:40:23] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:40:23] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:40:23] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:40:23] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:40:23] [INFO] Surveillance de la charge système...
+[2025-10-05 21:40:23] [INFO] Load Average: 0.66 (CPU: 12)
+[2025-10-05 21:40:23] [SUCCESS] Charge système: 0.66 - Normal
+[2025-10-05 21:40:23] [INFO] Nombre de processus: 432
+[2025-10-05 21:40:23] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:40:23] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:40:23] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:40:23] [INFO] Top 10 processus CPU:
+[2025-10-05 21:40:23] [INFO]   PID:1151036 User:mohamed+ CPU:14.0% MEM:1.6% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 21:40:23] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:40:23] [INFO]   PID:1089688 User:mohamed+ CPU:6.6% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:40:23] [INFO]   PID:1092335 User:mohamed+ CPU:6.5% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:40:23] [INFO]   PID:1049865 User:mohamed+ CPU:3.3% MEM:7.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:40:23] [INFO]   PID:1068792 User:mohamed+ CPU:2.9% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:40:23] [INFO]   PID:1902 User:mohamed+ CPU:2.7% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:40:23] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:40:23] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:40:23] [INFO]   PID:1151159 User:root CPU:2.4% MEM:0.0% CMD:/bin/bash ./main.sh 
+[2025-10-05 21:40:23] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:40:23] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:40:23] [INFO]   PID:1049865 User:mohamed+ CPU:3.3% MEM:7.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:40:23] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.7% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:40:23] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:40:23] [INFO]   PID:1068792 User:mohamed+ CPU:2.9% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:40:23] [INFO]   PID:1088724 User:mohamed+ CPU:0.6% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:40:23] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:40:23] [INFO]   PID:1092335 User:mohamed+ CPU:6.5% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:40:23] [INFO]   PID:1089688 User:mohamed+ CPU:6.6% MEM:2.3% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:40:23] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:40:23] [INFO] Recherche de processus zombies...
+[2025-10-05 21:40:23] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:40:23] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:40:23] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:40:23] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:40:23] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:40:23] [INFO] Surveillance du processus: docker
+[2025-10-05 21:40:23] [ERROR] Processus docker non trouvé
+[2025-10-05 21:40:23] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:40:23] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:40:23] [INFO] Vérification des services critiques...
+[2025-10-05 21:40:23] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:40:23] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:40:23] [INFO] Analyse des logs de services...
+[2025-10-05 21:40:23] [SUCCESS] Aucune erreur détectée dans les logs récents
+[2025-10-05 21:40:23] [SUCCESS] Monitoring des services terminé
+[2025-10-05 21:40:23] [INFO] === Début du monitoring réseau ===
+[2025-10-05 21:40:23] [INFO] Test de connectivité réseau...
+[2025-10-05 21:40:23] [SUCCESS] Connectivité OK vers 8.8.8.8
+[2025-10-05 21:40:23] [SUCCESS] Connectivité OK vers 1.1.1.1
+[2025-10-05 21:40:23] [SUCCESS] Connectivité OK vers google.com
+[2025-10-05 21:40:24] [SUCCESS] Connectivité réseau: OK
+[2025-10-05 21:40:24] [INFO] Surveillance des interfaces réseau...
+[2025-10-05 21:40:24] [WARNING] Interface lo: UNKNOWN
+[2025-10-05 21:40:24] [WARNING] Interface enp0s31f6: DOWN
+[2025-10-05 21:40:24] [SUCCESS] Interface wlp113s0: UP (192.168.0.105/24 fe80::9326:aacf:96fe:90d7/64)
+[2025-10-05 21:40:24] [WARNING] Interface virbr0: DOWN
+[2025-10-05 21:40:24] [SUCCESS] Interface br-05e018b43d75: UP (172.18.0.1/16 fe80::c060:1fff:fef9:f15/64)
+[2025-10-05 21:40:24] [WARNING] Interface docker0: DOWN
+[2025-10-05 21:40:24] [SUCCESS] Interface veth3ff5f72@if2: UP (fe80::2852:aff:fe81:f0f3/64)
+[2025-10-05 21:40:24] [INFO] Scan des ports ouverts...
+[2025-10-05 21:40:24] [INFO] Nombre de ports en écoute: 16
+[2025-10-05 21:40:24] [INFO] Ports TCP en écoute:
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      200             127.0.0.1:5432       0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096              0.0.0.0:22         0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096              0.0.0.0:80         0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096        127.0.0.53%lo:53         0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      511             127.0.0.1:6463       0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096           127.0.0.54:53         0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096            127.0.0.1:631        0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      32          192.168.122.1:53         0.0.0.0:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096                 [::]:22            [::]:*
+[2025-10-05 21:40:24] [INFO]   tcp   LISTEN 0      4096   [::ffff:127.0.0.1]:63342            *:*
+[2025-10-05 21:40:24] [INFO] Analyse du trafic réseau...
+[2025-10-05 21:40:24] [INFO] Interface lo: RX=1608MB TX=1608MB
+[2025-10-05 21:40:24] [INFO] Interface wlp113s0: RX=48903MB TX=3069MB
+[2025-10-05 21:40:24] [INFO] Interface br-05e018b43d75: RX=0MB TX=8MB
+[2025-10-05 21:40:24] [INFO] Interface veth3ff5f72: RX=0MB TX=8MB
+[2025-10-05 21:40:24] [INFO] Connexions établies: 32
+[2025-10-05 21:40:24] [SUCCESS] Monitoring réseau terminé
+[2025-10-05 21:40:24] [INFO] Génération du rapport système...
+[2025-10-05 21:40:24] [SUCCESS] Rapport HTML généré avec succès: /home/mohamed-amine-haouat/DevOps/Bash-Scripting/brief-1/reports/system_report_20251005_214024.html
+[2025-10-05 21:40:24] [SUCCESS] Rapport généré: /home/mohamed-amine-haouat/DevOps/Bash-Scripting/brief-1/reports/system_report_20251005_214024.html
+[2025-10-05 21:40:24] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 21:40:24] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 21:40:24] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 21:40:24] [INFO] Nettoyage en cours...
+[2025-10-05 21:40:24] [INFO] Répertoire temporaire supprimé: /tmp/tmp.DfLZFQJN92
+[2025-10-05 21:40:24] [INFO] Nettoyage terminé
+[2025-10-05 21:51:07] [INFO] Nettoyage en cours...
+[2025-10-05 21:51:07] [INFO] Nettoyage terminé
+[2025-10-05 21:51:48] [INFO] Nettoyage en cours...
+[2025-10-05 21:51:48] [INFO] Nettoyage terminé
+[2025-10-05 21:52:19] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:52:19] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:52:19] [INFO] Date: 2025-10-05 21:52:19
+[2025-10-05 21:52:19] [INFO] Utilisateur: mohamed-amine-haouat
+[2025-10-05 21:52:20] [INFO] Validation des prérequis système...
+[2025-10-05 21:52:20] [WARNING] Script non exécuté en root - certaines fonctionnalités limitées
+[2025-10-05 21:52:20] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:52:20] [INFO] Répertoire temporaire: /tmp/tmp.1nsxdwBc4i
+[2025-10-05 21:52:20] [INFO] === Début du monitoring système ===
+[2025-10-05 21:52:20] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:52:20] [INFO] Utilisation CPU: 10%
+[2025-10-05 21:52:20] [SUCCESS] CPU: 10% - Normal
+[2025-10-05 21:52:20] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:52:20] [INFO] Mémoire: 10064MB / 15719MB (64%)
+[2025-10-05 21:52:20] [SUCCESS] Mémoire: 64% - Normal
+[2025-10-05 21:52:20] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:52:20] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:52:20] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:52:20] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:52:20] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:52:20] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:52:20] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:52:20] [INFO] Surveillance de la charge système...
+[2025-10-05 21:52:20] [INFO] Load Average: 0.94 (CPU: 12)
+[2025-10-05 21:52:20] [SUCCESS] Charge système: 0.94 - Normal
+[2025-10-05 21:52:20] [INFO] Nombre de processus: 433
+[2025-10-05 21:52:20] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:52:20] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:52:20] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:52:20] [INFO] Top 10 processus CPU:
+[2025-10-05 21:52:20] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:52:20] [INFO]   PID:1157381 User:mohamed+ CPU:7.4% MEM:0.0% CMD:/bin/bash ./main.sh -v 
+[2025-10-05 21:52:20] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:20] [INFO]   PID:1092335 User:mohamed+ CPU:6.3% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:52:20] [INFO]   PID:1049865 User:mohamed+ CPU:3.3% MEM:7.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:20] [INFO]   PID:1068792 User:mohamed+ CPU:2.9% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:52:20] [INFO]   PID:1902 User:mohamed+ CPU:2.8% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:52:20] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:52:20] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:52:20] [INFO]   PID:1092294 User:mohamed+ CPU:1.9% MEM:1.0% CMD:/usr/share/code/code --type=zygote --no-
+[2025-10-05 21:52:20] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:52:20] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:52:20] [INFO]   PID:1049865 User:mohamed+ CPU:3.3% MEM:7.5% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:20] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:20] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.3% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:52:20] [INFO]   PID:1068792 User:mohamed+ CPU:2.9% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:52:20] [INFO]   PID:1088724 User:mohamed+ CPU:0.5% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:52:20] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:52:20] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:20] [INFO]   PID:1092335 User:mohamed+ CPU:6.3% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:52:20] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.1% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:20] [INFO] Recherche de processus zombies...
+[2025-10-05 21:52:21] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:52:21] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:52:21] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:52:21] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:52:21] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:52:21] [INFO] Surveillance du processus: docker
+[2025-10-05 21:52:21] [ERROR] Processus docker non trouvé
+[2025-10-05 21:52:21] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:52:21] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:52:21] [INFO] Vérification des services critiques...
+[2025-10-05 21:52:21] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:52:21] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:52:21] [INFO] Analyse des logs de services...
+[2025-10-05 21:52:21] [WARNING] Permissions root requises pour analyser les logs complets
+[2025-10-05 21:52:21] [INFO] Nettoyage en cours...
+[2025-10-05 21:52:21] [INFO] Répertoire temporaire supprimé: /tmp/tmp.1nsxdwBc4i
+[2025-10-05 21:52:21] [INFO] Nettoyage terminé
+[2025-10-05 21:52:57] [INFO] Démarrage de SysMonitor Pro
+[2025-10-05 21:52:57] [INFO] Serveur: med-haouat-Latitude-5521
+[2025-10-05 21:52:57] [INFO] Date: 2025-10-05 21:52:57
+[2025-10-05 21:52:57] [INFO] Utilisateur: root
+[2025-10-05 21:52:57] [INFO] Validation des prérequis système...
+[2025-10-05 21:52:57] [SUCCESS] Prérequis validés avec succès
+[2025-10-05 21:52:57] [INFO] Répertoire temporaire: /tmp/tmp.ar1InT93FT
+[2025-10-05 21:52:57] [INFO] === Début du monitoring système ===
+[2025-10-05 21:52:57] [INFO] Surveillance de l'utilisation CPU...
+[2025-10-05 21:52:58] [INFO] Utilisation CPU: 14%
+[2025-10-05 21:52:58] [SUCCESS] CPU: 14% - Normal
+[2025-10-05 21:52:58] [INFO] Surveillance de la mémoire...
+[2025-10-05 21:52:58] [INFO] Mémoire: 10246MB / 15719MB (65%)
+[2025-10-05 21:52:58] [SUCCESS] Mémoire: 65% - Normal
+[2025-10-05 21:52:58] [INFO] SWAP: 1803MB / 12287MB (14%)
+[2025-10-05 21:52:58] [SUCCESS] SWAP: 14% - Normal
+[2025-10-05 21:52:58] [INFO] Surveillance de l'espace disque...
+[2025-10-05 21:52:58] [INFO] Partition /: 160G / 233G (73%)
+[2025-10-05 21:52:58] [SUCCESS] Disque /: 73% - Normal
+[2025-10-05 21:52:58] [INFO] Partition /boot/efi: 29M / 1.1G (3%)
+[2025-10-05 21:52:58] [SUCCESS] Disque /boot/efi: 3% - Normal
+[2025-10-05 21:52:58] [INFO] Surveillance de la charge système...
+[2025-10-05 21:52:58] [INFO] Load Average: 0.68 (CPU: 12)
+[2025-10-05 21:52:58] [SUCCESS] Charge système: 0.68 - Normal
+[2025-10-05 21:52:58] [INFO] Nombre de processus: 438
+[2025-10-05 21:52:58] [SUCCESS] Monitoring système terminé
+[2025-10-05 21:52:58] [INFO] === Début du monitoring des processus ===
+[2025-10-05 21:52:58] [INFO] Analyse des processus les plus gourmands...
+[2025-10-05 21:52:58] [INFO] Top 10 processus CPU:
+[2025-10-05 21:52:58] [INFO]   PID:1158299 User:mohamed+ CPU:12.6% MEM:1.6% CMD:/opt/google/chrome/chrome --type=rendere
+[2025-10-05 21:52:58] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:52:58] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:58] [INFO]   PID:1092335 User:mohamed+ CPU:6.3% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:52:58] [INFO]   PID:1158455 User:root CPU:6.2% MEM:0.0% CMD:/bin/bash ./main.sh -v 
+[2025-10-05 21:52:58] [INFO]   PID:1049865 User:mohamed+ CPU:3.4% MEM:7.7% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:58] [INFO]   PID:1068792 User:mohamed+ CPU:2.9% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:52:58] [INFO]   PID:1902 User:mohamed+ CPU:2.8% MEM:1.4% CMD:/usr/bin/gnome-shell 
+[2025-10-05 21:52:58] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:52:58] [INFO]   PID:497752 User:mohamed+ CPU:2.6% MEM:0.9% CMD:/opt/brave.com/brave/brave --type=gpu-pr
+[2025-10-05 21:52:58] [INFO] Top 10 processus Mémoire:
+[2025-10-05 21:52:58] [INFO]   PID:1060479 User:mohamed+ CPU:2.7% MEM:16.4% CMD:/home/mohamed-amine-haouat/.local/share/
+[2025-10-05 21:52:58] [INFO]   PID:1049865 User:mohamed+ CPU:3.4% MEM:7.7% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:58] [INFO]   PID:840859 User:mohamed+ CPU:0.7% MEM:3.6% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:58] [INFO]   PID:515550 User:mohamed+ CPU:7.7% MEM:3.4% CMD:/proc/self/exe --type=renderer --crashpa
+[2025-10-05 21:52:58] [INFO]   PID:1068792 User:mohamed+ CPU:2.9% MEM:2.7% CMD:/snap/postman/354/usr/share/postman/post
+[2025-10-05 21:52:58] [INFO]   PID:1088724 User:mohamed+ CPU:0.5% MEM:2.5% CMD:/opt/google/chrome/chrome 
+[2025-10-05 21:52:58] [INFO]   PID:497706 User:mohamed+ CPU:1.3% MEM:2.5% CMD:/opt/brave.com/brave/brave 
+[2025-10-05 21:52:58] [INFO]   PID:1089688 User:mohamed+ CPU:7.3% MEM:2.4% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:58] [INFO]   PID:1092335 User:mohamed+ CPU:6.3% MEM:2.3% CMD:/usr/share/code/code --type=zygote 
+[2025-10-05 21:52:58] [INFO]   PID:497810 User:mohamed+ CPU:0.3% MEM:2.0% CMD:/opt/brave.com/brave/brave --type=render
+[2025-10-05 21:52:58] [INFO] Recherche de processus zombies...
+[2025-10-05 21:52:58] [SUCCESS] Aucun processus zombie détecté
+[2025-10-05 21:52:58] [INFO] Surveillance du processus: nginx
+[2025-10-05 21:52:58] [SUCCESS] Processus nginx actif - PID:510475 CPU:0.0% MEM:0.0% RSS:688KB
+[2025-10-05 21:52:58] [INFO] Surveillance du processus: postgres
+[2025-10-05 21:52:58] [SUCCESS] Processus postgres actif - PID:1501 CPU:0.0% MEM:0.0% RSS:15992KB
+[2025-10-05 21:52:58] [INFO] Surveillance du processus: docker
+[2025-10-05 21:52:58] [ERROR] Processus docker non trouvé
+[2025-10-05 21:52:58] [SUCCESS] Monitoring des processus terminé
+[2025-10-05 21:52:58] [INFO] === Début du monitoring des services ===
+[2025-10-05 21:52:58] [INFO] Vérification des services critiques...
+[2025-10-05 21:52:58] [SUCCESS] Service cron: ACTIF
+[2025-10-05 21:52:58] [SUCCESS] Service rsyslog: ACTIF
+[2025-10-05 21:52:58] [INFO] Analyse des logs de services...
+[2025-10-05 21:52:58] [SUCCESS] Aucune erreur détectée dans les logs récents
+[2025-10-05 21:52:58] [SUCCESS] Monitoring des services terminé
+[2025-10-05 21:52:58] [INFO] === Début du monitoring réseau ===
+[2025-10-05 21:52:58] [INFO] Test de connectivité réseau...
+[2025-10-05 21:52:58] [SUCCESS] Connectivité OK vers 8.8.8.8
+[2025-10-05 21:52:58] [SUCCESS] Connectivité OK vers 1.1.1.1
+[2025-10-05 21:52:59] [SUCCESS] Connectivité OK vers google.com
+[2025-10-05 21:52:59] [SUCCESS] Connectivité réseau: OK
+[2025-10-05 21:52:59] [INFO] Surveillance des interfaces réseau...
+[2025-10-05 21:52:59] [WARNING] Interface lo: UNKNOWN
+[2025-10-05 21:52:59] [WARNING] Interface enp0s31f6: DOWN
+[2025-10-05 21:52:59] [SUCCESS] Interface wlp113s0: UP (192.168.0.105/24 fe80::9326:aacf:96fe:90d7/64)
+[2025-10-05 21:52:59] [WARNING] Interface virbr0: DOWN
+[2025-10-05 21:52:59] [SUCCESS] Interface br-05e018b43d75: UP (172.18.0.1/16 fe80::c060:1fff:fef9:f15/64)
+[2025-10-05 21:52:59] [WARNING] Interface docker0: DOWN
+[2025-10-05 21:52:59] [SUCCESS] Interface veth3ff5f72@if2: UP (fe80::2852:aff:fe81:f0f3/64)
+[2025-10-05 21:52:59] [INFO] Scan des ports ouverts...
+[2025-10-05 21:52:59] [INFO] Nombre de ports en écoute: 17
+[2025-10-05 21:52:59] [INFO] Ports TCP en écoute:
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      200             127.0.0.1:5432       0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      4096              0.0.0.0:22         0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      4096              0.0.0.0:80         0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      4096        127.0.0.53%lo:53         0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      511             127.0.0.1:6463       0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      4096           127.0.0.54:53         0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      4096            127.0.0.1:631        0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      511               0.0.0.0:5500       0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      32          192.168.122.1:53         0.0.0.0:*
+[2025-10-05 21:52:59] [INFO]   tcp   LISTEN 0      4096                 [::]:22            [::]:*
+[2025-10-05 21:52:59] [INFO] Analyse du trafic réseau...
+[2025-10-05 21:52:59] [INFO] Interface lo: RX=1611MB TX=1611MB
+[2025-10-05 21:52:59] [INFO] Interface wlp113s0: RX=48979MB TX=3072MB
+[2025-10-05 21:52:59] [INFO] Interface br-05e018b43d75: RX=0MB TX=8MB
+[2025-10-05 21:52:59] [INFO] Interface veth3ff5f72: RX=0MB TX=8MB
+[2025-10-05 21:52:59] [INFO] Connexions établies: 46
+[2025-10-05 21:52:59] [SUCCESS] Monitoring réseau terminé
+[2025-10-05 21:52:59] [INFO] Génération du rapport système...
+[2025-10-05 21:52:59] [SUCCESS] Rapport HTML généré avec succès: /home/mohamed-amine-haouat/DevOps/Bash-Scripting/brief-1/reports/system_report_20251005_215259.html
+[2025-10-05 21:52:59] [SUCCESS] Rapport généré: /home/mohamed-amine-haouat/DevOps/Bash-Scripting/brief-1/reports/system_report_20251005_215259.html
+[2025-10-05 21:52:59] [SUCCESS] ╔═══════════════════════════════════════════════════╗
+[2025-10-05 21:52:59] [SUCCESS] ║  Monitoring terminé avec succès                   ║
+[2025-10-05 21:52:59] [SUCCESS] ╚═══════════════════════════════════════════════════╝
+[2025-10-05 21:52:59] [INFO] Nettoyage en cours...
+[2025-10-05 21:52:59] [INFO] Répertoire temporaire supprimé: /tmp/tmp.ar1InT93FT
+[2025-10-05 21:52:59] [INFO] Nettoyage terminé
